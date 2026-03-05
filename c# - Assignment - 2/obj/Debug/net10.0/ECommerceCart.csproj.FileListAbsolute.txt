@@ -1,0 +1,28 @@
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\obj\Debug\net10.0\ECommerceCart.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\obj\Debug\net10.0\ECommerceCart.AssemblyInfoInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\obj\Debug\net10.0\ECommerceCart.AssemblyInfo.cs
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\obj\Debug\net10.0\ECommerceCart.csproj.CoreCompileInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\bin\Debug\net10.0\ECommerceCart.exe
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\bin\Debug\net10.0\ECommerceCart.deps.json
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\bin\Debug\net10.0\ECommerceCart.runtimeconfig.json
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\bin\Debug\net10.0\ECommerceCart.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\bin\Debug\net10.0\ECommerceCart.pdb
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\obj\Debug\net10.0\ECommerceCart.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\obj\Debug\net10.0\refint\ECommerceCart.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\obj\Debug\net10.0\ECommerceCart.pdb
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\obj\Debug\net10.0\ECommerceCart.genruntimeconfig.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\ECommerceCart_net10 (1)\obj\Debug\net10.0\ref\ECommerceCart.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\bin\Debug\net10.0\ECommerceCart.exe
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\bin\Debug\net10.0\ECommerceCart.deps.json
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\bin\Debug\net10.0\ECommerceCart.runtimeconfig.json
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\bin\Debug\net10.0\ECommerceCart.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\bin\Debug\net10.0\ECommerceCart.pdb
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\obj\Debug\net10.0\ECommerceCart.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\obj\Debug\net10.0\ECommerceCart.AssemblyInfoInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\obj\Debug\net10.0\ECommerceCart.AssemblyInfo.cs
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\obj\Debug\net10.0\ECommerceCart.csproj.CoreCompileInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\obj\Debug\net10.0\ECommerceCart.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\obj\Debug\net10.0\refint\ECommerceCart.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\obj\Debug\net10.0\ECommerceCart.pdb
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\obj\Debug\net10.0\ECommerceCart.genruntimeconfig.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 2\obj\Debug\net10.0\ref\ECommerceCart.dll

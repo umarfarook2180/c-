@@ -1,0 +1,38 @@
+[
+  {
+    "Id": 1,
+    "Name": "Wireless Mouse",
+    "Price": 799.99,
+    "Stock": 25
+  },
+  {
+    "Id": 2,
+    "Name": "Laptop Stand",
+    "Price": 1299.5,
+    "Stock": 10
+  },
+  {
+    "Id": 3,
+    "Name": "USB-C Cable",
+    "Price": 299.0,
+    "Stock": 100
+  },
+  {
+    "Id": 4,
+    "Name": "Mechanical Keyboard",
+    "Price": 3499.0,
+    "Stock": 15
+  },
+  {
+    "Id": 5,
+    "Name": "Noise-Cancelling Headphones",
+    "Price": 5999.0,
+    "Stock": 8
+  },
+  {
+    "Id": 6,
+    "Name": "Webcam 1080p",
+    "Price": 2199.0,
+    "Stock": 2
+  }
+]

@@ -1,0 +1,10 @@
+Nova Mart - Cart/Checkout Summary
+================================
+ID   Product                        Qty      Price     Subtotal
+6    Webcam 1080p                    10 ₹ 2,199.00  ₹ 21,990.00
+----------------------------------------------------------------
+Subtotal: ₹ 21,990.00
+Discount: -₹ 1,099.50 (5% over ₹ 5,000.00)
+Tax: ₹ 3,760.29 (18% )
+Grand Total: ₹ 24,650.79
+

@@ -1,0 +1,24 @@
+﻿[
+  {
+    "Id": 1,
+    "Title": "Submit weekly report",
+    "DueDate": "2026-02-11T10:51:28.4788012+05:30",
+    "IsCompleted": false,
+    "Priority": 0,
+    "Tags": [
+      "Work"
+    ],
+    "ReminderSent": true
+  },
+  {
+    "Id": 2,
+    "Title": "Pay electricity bill",
+    "DueDate": "2026-02-12T10:00:00+05:30",
+    "IsCompleted": true,
+    "Priority": 1,
+    "Tags": [
+      "Personal"
+    ],
+    "ReminderSent": false
+  }
+]

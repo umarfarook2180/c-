@@ -1,0 +1,18 @@
+[
+  {
+    "Profile": {
+      "Name": "umar farook",
+      "Age": 22,
+      "Gender": 0,
+      "Location": "Noida",
+      "MonthlyIncome": 10000
+    },
+    "AgeGroup": 1,
+    "IncomeGroup": 1,
+    "Answers": {
+      "Are you satisfied with your job?": "yes",
+      "Do you work remotely?": "no"
+    },
+    "TimestampUtc": "2026-03-05T05:08:22.3797533Z"
+  }
+]

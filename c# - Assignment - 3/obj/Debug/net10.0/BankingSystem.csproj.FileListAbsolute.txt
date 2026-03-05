@@ -1,0 +1,28 @@
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\obj\Debug\net10.0\BankingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\obj\Debug\net10.0\BankingSystem.AssemblyInfoInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\obj\Debug\net10.0\BankingSystem.AssemblyInfo.cs
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\obj\Debug\net10.0\BankingSystem.csproj.CoreCompileInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\bin\Debug\net10.0\BankingSystem.exe
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\bin\Debug\net10.0\BankingSystem.deps.json
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\bin\Debug\net10.0\BankingSystem.runtimeconfig.json
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\bin\Debug\net10.0\BankingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\bin\Debug\net10.0\BankingSystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\obj\Debug\net10.0\BankingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\obj\Debug\net10.0\refint\BankingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\obj\Debug\net10.0\BankingSystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\obj\Debug\net10.0\BankingSystem.genruntimeconfig.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\BankingSystemLinqDelegates_net10\BankingSystemLinqDelegates\obj\Debug\net10.0\ref\BankingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\bin\Debug\net10.0\BankingSystem.exe
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\bin\Debug\net10.0\BankingSystem.deps.json
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\bin\Debug\net10.0\BankingSystem.runtimeconfig.json
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\bin\Debug\net10.0\BankingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\bin\Debug\net10.0\BankingSystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\obj\Debug\net10.0\BankingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\obj\Debug\net10.0\BankingSystem.AssemblyInfoInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\obj\Debug\net10.0\BankingSystem.AssemblyInfo.cs
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\obj\Debug\net10.0\BankingSystem.csproj.CoreCompileInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\obj\Debug\net10.0\BankingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\obj\Debug\net10.0\refint\BankingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\obj\Debug\net10.0\BankingSystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\obj\Debug\net10.0\BankingSystem.genruntimeconfig.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 3\obj\Debug\net10.0\ref\BankingSystem.dll

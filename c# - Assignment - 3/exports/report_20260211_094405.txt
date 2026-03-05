@@ -1,0 +1,9 @@
+SwiftTrust Bank - Accounts Report
+----------------------------------------
+Rohit Verma | #CA2001 | Current | Balance: ₹ 50,000.00
+Rohit Verma | #CA2001 | Current | Balance: ₹ 50,000.00
+Aisha Khan | #SB1001 | Savings | Balance: ₹ 25,000.00
+Aisha Khan | #SB1001 | Savings | Balance: ₹ 25,000.00
+
+Summary by Balance Category:
+- Mid Balance (10,000–50,000): 4

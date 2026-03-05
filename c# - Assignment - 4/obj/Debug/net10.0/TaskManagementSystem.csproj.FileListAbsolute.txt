@@ -1,0 +1,28 @@
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\bin\Debug\net10.0\TaskManagementSystem.exe
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\bin\Debug\net10.0\TaskManagementSystem.deps.json
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\bin\Debug\net10.0\TaskManagementSystem.runtimeconfig.json
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\bin\Debug\net10.0\TaskManagementSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\bin\Debug\net10.0\TaskManagementSystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\obj\Debug\net10.0\TaskManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\obj\Debug\net10.0\TaskManagementSystem.AssemblyInfoInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\obj\Debug\net10.0\TaskManagementSystem.AssemblyInfo.cs
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\obj\Debug\net10.0\TaskManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\obj\Debug\net10.0\TaskManagementSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\obj\Debug\net10.0\refint\TaskManagementSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\obj\Debug\net10.0\TaskManagementSystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\obj\Debug\net10.0\TaskManagementSystem.genruntimeconfig.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\TaskManagementSystem_net10\obj\Debug\net10.0\ref\TaskManagementSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\bin\Debug\net10.0\TaskManagementSystem.exe
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\bin\Debug\net10.0\TaskManagementSystem.deps.json
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\bin\Debug\net10.0\TaskManagementSystem.runtimeconfig.json
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\bin\Debug\net10.0\TaskManagementSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\bin\Debug\net10.0\TaskManagementSystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\obj\Debug\net10.0\TaskManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\obj\Debug\net10.0\TaskManagementSystem.AssemblyInfoInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\obj\Debug\net10.0\TaskManagementSystem.AssemblyInfo.cs
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\obj\Debug\net10.0\TaskManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\obj\Debug\net10.0\TaskManagementSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\obj\Debug\net10.0\refint\TaskManagementSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\obj\Debug\net10.0\TaskManagementSystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\obj\Debug\net10.0\TaskManagementSystem.genruntimeconfig.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 4\obj\Debug\net10.0\ref\TaskManagementSystem.dll

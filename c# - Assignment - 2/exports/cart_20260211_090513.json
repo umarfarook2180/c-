@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "price": 799.99,
+      "quantity": 5,
+      "subtotal": 3999.95
+    }
+  ],
+  "subtotal": 3999.95,
+  "discount": 0,
+  "tax": 719.99,
+  "grandTotal": 4719.94,
+  "generatedAt": "2026-02-11 09:05:13Z"
+}

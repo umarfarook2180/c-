@@ -1,0 +1,9 @@
+Nova Mart - Cart/Checkout Summary
+================================
+ID   Product                        Qty      Price     Subtotal
+1    Wireless Mouse                   5   ₹ 799.99   ₹ 3,999.95
+----------------------------------------------------------------
+Subtotal: ₹ 3,999.95
+Tax: ₹ 719.99 (18% )
+Grand Total: ₹ 4,719.94
+

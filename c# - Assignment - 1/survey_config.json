@@ -1,0 +1,14 @@
+{
+  "Student": [
+    "Do you use online learning platforms?",
+    "What subject do you enjoy most?"
+  ],
+  "Professional": [
+    "Are you satisfied with your job?",
+    "Do you work remotely?"
+  ],
+  "Retired": [
+    "Do you volunteer regularly?",
+    "What hobbies keep you engaged?"
+  ]
+}

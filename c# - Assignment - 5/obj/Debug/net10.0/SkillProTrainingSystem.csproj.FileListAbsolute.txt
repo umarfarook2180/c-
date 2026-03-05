@@ -1,0 +1,28 @@
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\obj\Debug\net10.0\SkillProTrainingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\obj\Debug\net10.0\SkillProTrainingSystem.AssemblyInfoInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\obj\Debug\net10.0\SkillProTrainingSystem.AssemblyInfo.cs
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\obj\Debug\net10.0\SkillProTrainingSystem.csproj.CoreCompileInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\bin\Debug\net10.0\SkillProTrainingSystem.exe
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\bin\Debug\net10.0\SkillProTrainingSystem.deps.json
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\bin\Debug\net10.0\SkillProTrainingSystem.runtimeconfig.json
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\bin\Debug\net10.0\SkillProTrainingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\bin\Debug\net10.0\SkillProTrainingSystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\obj\Debug\net10.0\SkillProTrainingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\obj\Debug\net10.0\refint\SkillProTrainingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\obj\Debug\net10.0\SkillProTrainingSystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\obj\Debug\net10.0\SkillProTrainingSystem.genruntimeconfig.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\SkillProTrainingSystem_net10_interactive\SkillProTrainingSystem\obj\Debug\net10.0\ref\SkillProTrainingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\bin\Debug\net10.0\SkillProTrainingSystem.exe
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\bin\Debug\net10.0\SkillProTrainingSystem.deps.json
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\bin\Debug\net10.0\SkillProTrainingSystem.runtimeconfig.json
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\bin\Debug\net10.0\SkillProTrainingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\bin\Debug\net10.0\SkillProTrainingSystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\obj\Debug\net10.0\SkillProTrainingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\obj\Debug\net10.0\SkillProTrainingSystem.AssemblyInfoInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\obj\Debug\net10.0\SkillProTrainingSystem.AssemblyInfo.cs
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\obj\Debug\net10.0\SkillProTrainingSystem.csproj.CoreCompileInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\obj\Debug\net10.0\SkillProTrainingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\obj\Debug\net10.0\refint\SkillProTrainingSystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\obj\Debug\net10.0\SkillProTrainingSystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\obj\Debug\net10.0\SkillProTrainingSystem.genruntimeconfig.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 5\obj\Debug\net10.0\ref\SkillProTrainingSystem.dll

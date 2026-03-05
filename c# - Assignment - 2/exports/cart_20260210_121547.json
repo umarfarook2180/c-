@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": 6,
+      "name": "Webcam 1080p",
+      "price": 2199.0,
+      "quantity": 10,
+      "subtotal": 21990.0
+    }
+  ],
+  "subtotal": 21990.0,
+  "discount": 1099.50,
+  "tax": 3760.29,
+  "grandTotal": 24650.79,
+  "generatedAt": "2026-02-10 12:15:47Z"
+}

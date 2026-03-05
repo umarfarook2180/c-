@@ -1,0 +1,47 @@
+[
+  {
+    "AccountNumber": "SB1001",
+    "HolderName": "Aisha Khan",
+    "AccountType": "Savings",
+    "Balance": 25000,
+    "Transactions": [
+      {
+        "Timestamp": "2026-02-11T09:38:08.7316243\u002B05:30",
+        "Type": "Deposit",
+        "Amount": 25000,
+        "BalanceAfter": 25000,
+        "Note": "Opening balance"
+      }
+    ]
+  },
+  {
+    "AccountNumber": "CA2001",
+    "HolderName": "Rohit Verma",
+    "AccountType": "Current",
+    "Balance": 50000,
+    "Transactions": [
+      {
+        "Timestamp": "2026-02-11T09:38:08.7319531\u002B05:30",
+        "Type": "Deposit",
+        "Amount": 50000,
+        "BalanceAfter": 50000,
+        "Note": "Opening balance"
+      }
+    ]
+  },
+  {
+    "AccountNumber": "PB3001",
+    "HolderName": "umar farook",
+    "AccountType": "Savings",
+    "Balance": 5000,
+    "Transactions": [
+      {
+        "Timestamp": "2026-02-11T09:41:45.9726432\u002B05:30",
+        "Type": "Deposit",
+        "Amount": 5000,
+        "BalanceAfter": 5000,
+        "Note": "Opening balance"
+      }
+    ]
+  }
+]

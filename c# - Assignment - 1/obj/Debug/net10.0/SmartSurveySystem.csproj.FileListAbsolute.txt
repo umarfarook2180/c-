@@ -1,0 +1,28 @@
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\bin\Debug\net10.0\SmartSurveySystem.exe
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\bin\Debug\net10.0\SmartSurveySystem.deps.json
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\bin\Debug\net10.0\SmartSurveySystem.runtimeconfig.json
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\bin\Debug\net10.0\SmartSurveySystem.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\bin\Debug\net10.0\SmartSurveySystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\obj\Debug\net10.0\SmartSurveySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\obj\Debug\net10.0\SmartSurveySystem.AssemblyInfoInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\obj\Debug\net10.0\SmartSurveySystem.AssemblyInfo.cs
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\obj\Debug\net10.0\SmartSurveySystem.csproj.CoreCompileInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\obj\Debug\net10.0\SmartSurveySystem.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\obj\Debug\net10.0\refint\SmartSurveySystem.dll
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\obj\Debug\net10.0\SmartSurveySystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\obj\Debug\net10.0\SmartSurveySystem.genruntimeconfig.cache
+C:\Users\UmarFarookMAQSoftwar\Downloads\SmartSurveySystem_net10_full_fixed\SmartSurveySystem_net10_full\obj\Debug\net10.0\ref\SmartSurveySystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\bin\Debug\net10.0\SmartSurveySystem.exe
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\bin\Debug\net10.0\SmartSurveySystem.deps.json
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\bin\Debug\net10.0\SmartSurveySystem.runtimeconfig.json
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\bin\Debug\net10.0\SmartSurveySystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\bin\Debug\net10.0\SmartSurveySystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\obj\Debug\net10.0\SmartSurveySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\obj\Debug\net10.0\SmartSurveySystem.AssemblyInfoInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\obj\Debug\net10.0\SmartSurveySystem.AssemblyInfo.cs
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\obj\Debug\net10.0\SmartSurveySystem.csproj.CoreCompileInputs.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\obj\Debug\net10.0\SmartSurveySystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\obj\Debug\net10.0\refint\SmartSurveySystem.dll
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\obj\Debug\net10.0\SmartSurveySystem.pdb
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\obj\Debug\net10.0\SmartSurveySystem.genruntimeconfig.cache
+C:\Users\UmarFarookMAQSoftwar\Documents\Assignment\c#\c# - Assignment - 1\obj\Debug\net10.0\ref\SmartSurveySystem.dll

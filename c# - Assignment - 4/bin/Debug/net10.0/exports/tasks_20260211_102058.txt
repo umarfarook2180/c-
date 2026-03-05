@@ -1,0 +1,3 @@
+﻿=== Task List Export ===
+ID 1 | Title: Submit weekly report | Due: 2026-02-11 10:51 | Completed: False | Priority: High [Tags: Work]
+ID 2 | Title: Pay electricity bill | Due: 2026-02-12 10:00 | Completed: True | Priority: Medium [Tags: Personal]
